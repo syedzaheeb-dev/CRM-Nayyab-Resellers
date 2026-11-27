@@ -1,0 +1,31 @@
+NicheCRM Frontend Completion Report
+Date: 2026-11-27
+
+Files changed
+- frontend/js/client.js
+- frontend/js/app.js
+- frontend/css/style.css
+- frontend/pages/dashboard/script.js
+- frontend/pages/niches/script.js
+- frontend/pages/leads/script.js
+- frontend/pages/niche-detail/script.js
+
+Work completed
+- Aligned lead status PATCH requests with the FastAPI query-parameter contract and improved API error handling.
+- Fixed the mobile menu listener and prevented niche updates/deletes from clearing the active page while refreshing navigation.
+- Made niche and lead forms submit through their form handlers, with validation and clear error feedback.
+- Updated dashboard Add Lead links to open the Add Lead modal.
+- Made country filters and CSV export read all matching lead pages instead of only the first 200.
+- Corrected niche detail lead counts and added protection against stale search results.
+- Restored status selection after failed updates and exposed list-loading errors in the UI.
+
+Verification
+- Frontend JavaScript syntax checks passed.
+- Backend Python compilation passed.
+- Served the frontend locally and verified dashboard, niches, and leads pages load.
+- Exercised niche and lead create, edit, delete, status update, niche-specific filtering, modal query parameters, CSV export, and mobile navigation in-browser.
+- Confirmed temporary test records were deleted and API counts returned to zero.
+- Restored the backend virtual environment dependencies from backend/requirements.txt and confirmed the API starts and responds.
+
+Remaining blockers
+- None identified.
